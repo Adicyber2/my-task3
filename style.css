@@ -1,0 +1,94 @@
+@font-face {
+    font-family: hey;
+    src: url(./Heuristica-Regular.otf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: hey;
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.main{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+}
+nav{
+    width: 100vw;
+    padding: 15px 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.first{
+    width: 20vw;
+    margin-left: 20px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+
+.third{
+    width: 20vw;
+    margin-right: 20px;
+    display: flex;
+    justify-content: space-between;
+   
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.main>h1{
+    padding: 20px 15px;
+    font-size: 20rem;
+    font-weight: 200;
+    text-align: center;
+
+}
+.product{
+    width: 20vw;
+    padding: 15px;
+    margin-left: 20px;
+    
+}
+.product>h3{
+   margin-top: 10px;
+   margin-bottom: 10px;
+}
+.last{
+    width: 100vw;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+img{
+    position: absolute;
+}
+#first{
+    height: 200px;
+    width: 150px;
+   top: 40%;
+   left: 65%;
+
+}
+#second{
+    height: 200px;
+    width: 150px;
+    top: 55%;
+    left: 72%;
+}
+#third{
+    height: 200px;
+    width: 150px;
+    top: 40%;
+    right: 10%;
+    
+}
